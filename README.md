@@ -33,6 +33,10 @@ The circuit is built from five stages, matching the schematic in this repository
 
 ## Measured Performance
 
+https://github.com/user-attachments/assets/ca8c2626-ed7d-4ccf-a1a8-205bc46dd689
+
+_Preliminary test at night with a weak laser (~0.03mW); lock-in could capture a SNR>1 at a range of at least 13 meters (space wasn't big enough to test full range)_
+
 | Parameter | Value |
 |---|---|
 | System gain | 3 × 10⁴ V/A |
@@ -43,6 +47,7 @@ The circuit is built from five stages, matching the schematic in this repository
 | Detection range | ≥ 18 m |
 | Input sensitivity | 18 nA |
 
+For a test in broad daylight, a 0.3mW infrared laser could be detected (had a SNR > 1) through all optical noise at least ~18 meters away (testing space wasn't big enough to see max distance).
 ## Repository Contents
 
 - `Lock-In Amplifier Schematic.kicad_sch` — full circuit schematic (KiCad)
