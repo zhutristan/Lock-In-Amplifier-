@@ -35,7 +35,7 @@ The circuit is built from five stages, matching the schematic in this repository
 
 https://github.com/user-attachments/assets/ca8c2626-ed7d-4ccf-a1a8-205bc46dd689
 
-_Preliminary test at night with a weak laser (~0.03mW); lock-in could capture a SNR>1 at a range of at least 13 meters (space wasn't big enough to test full range)_
+_Preliminary test at night with a weak laser (~0.03mW); lock-in could capture a SNR>1 at a range of at least 13 meters (space wasn't big enough to test full range). In the video, this is shown by the visible DC offset on the oscilloscope as my partner holds the laser 13 meters away from the lock-in._
 
 | Parameter | Value |
 |---|---|
